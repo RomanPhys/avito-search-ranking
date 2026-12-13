@@ -1,0 +1,12 @@
+data/
+cache/
+output/
+__pycache__/
+*.py[cod]
+*.parquet
+*.npz
+*.npy
+*.csv
+*.csv.gz
+.DS_Store
+.venv/
